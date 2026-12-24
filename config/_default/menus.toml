@@ -4,9 +4,19 @@
   weight = 10
 
 [[main]]
-  name = "Über"
-  url = "/about/"
+  name = "Politik"
+  url = "/politik/"
   weight = 20
+
+[[main]]
+  name = "Technik"
+  url = "/technik/"
+  weight = 30
+
+[[main]]
+  name = "Über mich"
+  url = "/about/"
+  weight = 40
 
 [[footer]]
   name = "Beiträge"
@@ -14,6 +24,16 @@
   weight = 10
 
 [[footer]]
-  name = "Über"
+  name = "Über mich"
   url = "/about/"
   weight = 20
+
+[[footer]]
+  name = "Antilibrary"
+  url = "/antilibrary/"
+  weight = 30
+
+[[footer]]
+  name = "RWRI"
+  url = "/rwri/"
+  weight = 40

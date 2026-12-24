@@ -11,6 +11,6 @@ description = "Dorfpolitik, Technik und die Welt – persönliche Notizen und Ar
     variant = "primary"
 
   [[home.actions]]
-    label = "Über diese Site"
-    url = "/about/"
+    label = "Politische Grundsätze"
+    url = "/politik/grundsaetze/"
     variant = "secondary"

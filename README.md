@@ -15,20 +15,33 @@ mit handgeschriebenem CSS, ohne Build-Schritt und ohne Webfonts.
 ## Lokal entwickeln
 
 ```bash
-hugo server
+hugo server -D
 ```
 
 Die Site läuft dann unter <http://localhost:1313/> und baut bei Änderungen
-automatisch neu.
+automatisch neu (Live-Reload). `-D` zieht auch Entwürfe (`draft: true`) mit.
+
+Wer nur den gebauten Stand ansehen will, kann stattdessen einen statischen
+Mini-Server auf `public/` starten (nach einem Build mit `hugo --minify`):
+
+```bash
+python3 -m http.server 8000 -d public
+```
+
+Dann unter <http://localhost:8000/>. **Nicht beides gleichzeitig** – Server und
+manuelle Builds schreiben beide nach `public/` und überschreiben sich sonst
+gegenseitig. HTML-Dateien direkt per Doppelklick zu öffnen funktioniert nicht
+(absolute Pfade wie `/css/…` zeigen dann ins Leere).
 
 ## Neue Beiträge anlegen
 
 ```bash
-hugo new content content/posts/mein-beitrag.md
+hugo new content posts/mein-beitrag.md
 ```
 
-Das Theme bringt einen eigenen Archetypen mit (`themes/systemone/archetypes/default.md`);
-neue Beiträge sind damit standardmäßig Entwürfe (`draft: true`).
+Der Pfad ist relativ zum Ordner `content/`. Das Theme bringt einen eigenen
+Archetypen mit (`themes/systemone/archetypes/default.md`); neue Beiträge sind
+damit standardmäßig Entwürfe (`draft: true`).
 
 ## Die Titel auf der Startseite
 
@@ -47,16 +60,45 @@ stammen:
 ```
 ├── config/_default/
 │   ├── hugo.toml      # Site-Konfiguration, theme = "systemone"
-│   ├── params.toml    # Theme-Parameter (Home-Hero, Beschreibung)
+│   ├── params.toml    # Theme-Parameter (Home-Hero, Buttons, Beschreibung)
 │   └── menus.toml     # Haupt- und Footer-Menü
 ├── content/
 │   ├── _index.md      # Startseite
-│   ├── about.md       # Einzelne Seite (/about/)
-│   └── posts/         # Beiträge (/posts/)
+│   ├── about.md       # /about/ – „Über mich"
+│   ├── antilibrary.md # /antilibrary/ – Antilibrary (permanent)
+│   ├── rwri.md        # /rwri/ – Kursnotizen (Platzhalter)
+│   ├── politik/       # /politik/ – Übersicht + fixe Seiten
+│   │   ├── _index.md  # Titel/Beschreibung der Übersichtsseite
+│   │   └── grundsaetze.md
+│   ├── technik/       # /technik/ – Übersicht + fixe Seiten
+│   │   ├── _index.md
+│   │   └── beispiel.md
+│   ├── categories/    # Titel/Beschreibung pro Kategorie
+│   └── posts/         # /posts/ – datierte Beiträge
 ├── static/CNAME       # Eigene Domain (wymann.eu) für GitHub Pages
 ├── themes/systemone   # Git-Submodule, gepinnt auf v0.1.1
 └── .github/workflows/hugo.yaml  # Build & Deploy auf GitHub Pages
 ```
+
+## Neue Seiten anlegen
+
+- **Fixe Seite (ohne Datum):** Datei direkt in `content/` legen, z. B.
+  `content/antilibrary.md` → `/antilibrary/`. Oder in einen Themen-Ordner:
+  `content/politik/piraten.md` → `/politik/piraten/`.
+- **Neue Seite in einem vorhandenen Ordner:** einfach eine `.md`-Datei in
+  `content/politik/` oder `content/technik/` legen – sie erscheint automatisch
+  auf der jeweiligen Übersichtsseite.
+- **Datierter Beitrag:** Datei in `content/posts/` mit `date:` im Front Matter.
+  Kategorien/Tags ebenfalls ins Front Matter (`categories: ["geschaefte"]`).
+- **Menü-Eintrag:** in `config/_default/menus.toml` unter `[[main]]` (Header)
+  oder `[[footer]]` (Footer) ergänzen – Menüs entstehen **nicht** automatisch.
+- **Hero-Buttons:** in `config/_default/params.toml` unter `[home]` →
+  `[[home.actions]]` (max. 2 werden angezeigt).
+- **Übersichtsseite eines Ordners:** Titel und Beschreibung stehen im
+  `_index.md` des Ordners; Fließtext rendert das Theme dort nicht.
+- **Bilder:** Datei nach `static/images/` legen und im Markdown referenzieren:
+  `![Alt-Text](/images/bild.jpg)`. Bilder selbst verkleinern/komprimieren –
+  das Theme hat noch keine Bild-Pipeline.
 
 ## Theme aktualisieren
 
@@ -88,7 +130,7 @@ Die Base-URL kommt aus `config/_default/hugo.toml` (`https://wymann.eu/`).
 
 **Einmaliger manueller Schritt 2 – DNS beim Domain-Anbieter:** Die Domain
 `wymann.eu` ist über `static/CNAME` hinterlegt (wird beim Build nach
-`public/` kopiert und mit deployt). Damit sie auf GitHub Pages zeigt:
+`public/` kopiert und mit deployt). Damit sie auf GitHub zeigt:
 
 - **Apex-Domain `wymann.eu`:** ALIAS/ANAME-Eintrag auf `nwymat.github.io` -
   oder A-Records auf die GitHub-IPs `185.199.108.153`, `185.199.109.153`,
