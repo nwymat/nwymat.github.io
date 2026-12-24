@@ -1,0 +1,40 @@
+baseURL = "https://nwymat.github.io/"
+title = "nwymat"
+locale = "de-DE"
+defaultContentLanguage = "de"
+
+# Systemone als klassisches Theme aus themes/systemone (Git-Submodule,
+# gepinnt auf Release v0.1.1). Kein Go nötig.
+# Achtung: theme muss als Top-Level-Key VOR den ersten [Tabellen] stehen,
+# sonst ordnet TOML es der vorherigen Tabelle zu.
+theme = "systemone"
+
+# Required for layouts/robots.txt to be rendered — Hugo ignores a custom
+# robots.txt template unless this is explicitly enabled.
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+  [markup.highlight]
+    lineNos = false
+    noClasses = false
+    style = "github"
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  page = ["HTML"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"

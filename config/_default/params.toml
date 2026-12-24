@@ -1,0 +1,16 @@
+description = "Persönliche Website von nwymat – erzeugt mit Hugo und dem Systemone-Theme."
+
+[home]
+  headline = "Notizen, Projekte und Gedanken."
+  highlight = "Notizen"
+  description = "Diese Site läuft mit Hugo und Systemone: editorialer Neubrutalismus mit handgeschriebenem CSS, ohne Build-Schritt und ohne Webfonts."
+
+  [[home.actions]]
+    label = "Beiträge lesen"
+    url = "/posts/"
+    variant = "primary"
+
+  [[home.actions]]
+    label = "Über diese Site"
+    url = "/about/"
+    variant = "secondary"

@@ -1,0 +1,7 @@
+# Hugo-Build-Ausgabe
+public/
+resources/
+.hugo_build.lock
+
+# macOS
+.DS_Store

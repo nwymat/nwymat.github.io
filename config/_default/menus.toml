@@ -1,0 +1,19 @@
+[[main]]
+  name = "Beiträge"
+  url = "/posts/"
+  weight = 10
+
+[[main]]
+  name = "Über"
+  url = "/about/"
+  weight = 20
+
+[[footer]]
+  name = "Beiträge"
+  url = "/posts/"
+  weight = 10
+
+[[footer]]
+  name = "Über"
+  url = "/about/"
+  weight = 20

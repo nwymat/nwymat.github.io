@@ -1,0 +1,3 @@
+[submodule "themes/systemone"]
+	path = themes/systemone
+	url = https://github.com/zetxek/systemone
