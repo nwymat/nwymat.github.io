@@ -1,3 +1,3 @@
 ---
-title: "nwymat"
+title: "Dorfpolitik, Technik und die Welt"
 ---
