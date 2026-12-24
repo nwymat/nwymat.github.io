@@ -1,3 +1,3 @@
 ---
-title: "Dorfpolitik, Technik und die Welt"
+title: "wymann.eu"
 ---

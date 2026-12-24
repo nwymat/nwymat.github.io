@@ -1,9 +1,9 @@
-description = "Persönliche Website von nwymat – erzeugt mit Hugo und dem Systemone-Theme."
+description = "Dorfpolitik, Technik und die Welt – persönliche Notizen und Artikel von Tino Wymann."
 
 [home]
-  headline = "Notizen, Projekte und Gedanken."
-  highlight = "Notizen"
-  description = "Diese Site läuft mit Hugo und Systemone: editorialer Neubrutalismus mit handgeschriebenem CSS, ohne Build-Schritt und ohne Webfonts."
+  headline = "Dorfpolitik, Technik und die Welt"
+  highlight = "Dorfpolitik"
+  description = "Notizen und Artikel zu Dorfpolitik, Technik und den großen Fragen der Welt."
 
   [[home.actions]]
     label = "Beiträge lesen"
