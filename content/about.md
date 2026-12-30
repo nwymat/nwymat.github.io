@@ -1,31 +1,31 @@
 ---
 title: "Über mich"
-description: "Wer hinter diesen Seiten steht."
+description: "Wer hier schreibt, wofür wir stehen, wie du mitmachen kannst."
 ---
+> Die Herrschenden müssen bewacht werden, nicht die Beherrschten.
+>
+> — Friedrich Dürrenmatt
 
-Platzhalter – ersetze diesen Text durch deine eigenen Worte.
+### Darum bin ich Pirat!
 
-## Steckbrief
+Ein immer grösserer Teil unseres Lebens findet digital statt. Grundrechte enden nicht am Bildschirm. Sie werden nicht nur durch Überwachung ausgehöhlt, sondern auch durch den Handel mit unseren Daten, intransparente Algorithmen und die Abhängigkeit von wenigen Plattformen.
 
-- **Name:** …
-- **Gemeinde:** …
-- **Partei:** Piraten
-- **Beruf:** …
+Ich bin seit 2025 im [Grossen Gemeinderat von Zollikofen](https://www.zollikofen.ch/informationggr) und im Vorstand der Piratenpartei Bern.
+Beruflich bin ich Elektroingenieur bei einem 16.7 Hz Energieversogungsunternehmen mit Fokus auf statische Frequenzumrichter und Simulationen. Mit [Linux und Open-Source](/technik/linux/) bin ich aufgewachsen. Die Szene ist mir immer noch nah und hat mein Denken geprägt.
 
-## Warum ich mich engagiere
+Siehe auch:\
+[LinkedIn](https://www.linkedin.com/in/nwymat)\
+[X](https://x.com/nwymat)
 
-Zwei bis drei Sätze dazu, warum du dich politisch engagierst.
+### Wie kann ich mitmachen?
 
-## Politische Grundsätze
+Die Piraten haben zwei Stammtische in der Region Bern:
 
-Meine Positionen habe ich auf der Seite
-[Politische Grundsätze](/politik/grundsaetze/) zusammengestellt.
+* Zweiter Dienstag im Monat / 20:00 Uhr / Hotel-Bahnhof Zollikfofen
+* Letzter Donnerstag im Monat / 18.00 Uhr / Erupt Lounge Bern
 
-## Kontakt
+Die aktuellen Termine sind hier zu finden: [Agenda](https://www.piratenpartei.ch/kalender/)
 
-Erreichbar unter: …
+Wir freuen uns über [Spenden](https://be.piratenpartei.ch/mitmachen/spenden/) und neue [Mitglieder](https://www.piratenpartei.ch/mitgliedschaft/).
 
----
-
-*Über diese Site: erzeugt mit [Hugo](https://gohugo.io) und dem Theme
-[Systemone](https://github.com/zetxek/systemone).*
+Hast Du Fragen? Dann melde Dich unverbindliche über folgende [Chats](https://www.piratenpartei.ch/chats-meetings/).

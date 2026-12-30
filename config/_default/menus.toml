@@ -19,21 +19,7 @@
   weight = 40
 
 [[footer]]
-  name = "Beiträge"
-  url = "/posts/"
+  name = "Zollikofen"
+  url = "/categories/zollikofen/"
   weight = 10
 
-[[footer]]
-  name = "Über mich"
-  url = "/about/"
-  weight = 20
-
-[[footer]]
-  name = "Antilibrary"
-  url = "/antilibrary/"
-  weight = 30
-
-[[footer]]
-  name = "RWRI"
-  url = "/rwri/"
-  weight = 40

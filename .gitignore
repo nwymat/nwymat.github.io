@@ -5,3 +5,7 @@ resources/
 
 # macOS
 .DS_Store
+
+# Editor-Dateien (Vim etc.)
+*.swp
+*~

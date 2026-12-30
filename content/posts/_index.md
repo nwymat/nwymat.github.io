@@ -1,4 +1,4 @@
 ---
 title: "Beiträge"
-description: "Notizen und Artikel – geschrieben mit Hugo und dem Systemone-Theme."
+description: "Notizen und Artikel aktueller Relevanz, mit Datum und Ablaufdatum – über alle Themen."
 ---
