@@ -1,6 +1,6 @@
 ---
 title: "Über mich"
-description: "Wer hier schreibt, wofür wir stehen, wie du mitmachen kannst."
+description: "Wer hier schreibt. Wofür wir stehen. Wie Du mitmachen kannst."
 ---
 > Die Herrschenden müssen bewacht werden, nicht die Beherrschten.
 >
@@ -11,7 +11,7 @@ description: "Wer hier schreibt, wofür wir stehen, wie du mitmachen kannst."
 Ein immer grösserer Teil unseres Lebens findet digital statt. Grundrechte enden nicht am Bildschirm. Sie werden nicht nur durch Überwachung ausgehöhlt, sondern auch durch den Handel mit unseren Daten, intransparente Algorithmen und die Abhängigkeit von wenigen Plattformen.
 
 Ich bin seit 2025 im [Grossen Gemeinderat von Zollikofen](https://www.zollikofen.ch/informationggr) und im Vorstand der Piratenpartei Bern.
-Beruflich bin ich Elektroingenieur bei einem 16.7 Hz Energieversogungsunternehmen mit Fokus auf statische Frequenzumrichter und Simulationen. Mit [Linux und Open-Source](/technik/linux/) bin ich aufgewachsen. Die Szene ist mir immer noch nah und hat mein Denken geprägt.
+Beruflich bin ich Elektroingenieur bei einem 16.7 Hz Energieversorgungsunternehmen mit Schwerpunkt statische Frequenzumrichter und Simulationen. Mit [Linux und Open-Source](/technik/linux/) bin ich aufgewachsen. Die Szene ist mir immer noch nah und hat mein Denken geprägt.
 
 Siehe auch:\
 [LinkedIn](https://www.linkedin.com/in/nwymat)\
@@ -21,11 +21,14 @@ Siehe auch:\
 
 Die Piraten haben zwei Stammtische in der Region Bern:
 
-* Zweiter Dienstag im Monat / 20:00 Uhr / Hotel-Bahnhof Zollikfofen
-* Letzter Donnerstag im Monat / 18.00 Uhr / Erupt Lounge Bern
+* Zweiter Dienstag im Monat / 20:00 Uhr / Hotel-Bahnhof Zollikofen
+* Letzter Donnerstag im Monat / 18:00 Uhr / Erupt Lounge Bern
 
 Die aktuellen Termine sind hier zu finden: [Agenda](https://www.piratenpartei.ch/kalender/)
 
 Wir freuen uns über [Spenden](https://be.piratenpartei.ch/mitmachen/spenden/) und neue [Mitglieder](https://www.piratenpartei.ch/mitgliedschaft/).
 
-Hast Du Fragen? Dann melde Dich unverbindliche über folgende [Chats](https://www.piratenpartei.ch/chats-meetings/).
+Hast Du Fragen? Dann melde Dich unverbindlich über folgende [Chats](https://www.piratenpartei.ch/chats-meetings/).
+
+### Kontakt
+tino.wymann@piratenpartei.ch

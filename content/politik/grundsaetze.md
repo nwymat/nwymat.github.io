@@ -3,7 +3,7 @@ title: "Politische Grundsätze"
 description: "Für Zollikofen, für Bern, für die Schweiz"
 weight: 1
 ---
-![Saeuleni Brutalismus](/saeulen_brutalismus.jpg)
+![Fünf Betonpfeiler eines brutalistischen Pavillons](/brutalismus_fuenf_saeulen.jpg)
 
 Die Piratenpartei hat auf Schweizerebene das [Manifest von Aarau](/politik/aarau/), das unsere Kernthemen aufzeigt. Auf Gemeinde- oder Kantonsebene halte ich mich persönlich an die folgenden fünf Säulen:
 
